@@ -1,3 +1,16 @@
+[Dubbo + Kryo 实现高速序列化](<https://www.jianshu.com/p/4317532e779a>)
+
+[浅析kryo](<https://www.jianshu.com/p/f56c9360936d>)
+
+[Kryo 使用指南](https://www.cnblogs.com/hntyzgn/p/7122709.html)
+
+[使用kryo做序列化会遇到的几个坑](<https://blog.csdn.net/varyall/article/details/80215227>)
+
+[深入理解 RPC 之序列化篇 --Kryo](<https://www.cnkirito.moe/rpc-serialize-1/>)
+
+[kryo优缺点](<https://blog.csdn.net/varyall/article/details/80215601>)
+
+[kryo](<https://github.com/EsotericSoftware/kryo>)
 ## 序列化
 
 序列化就是把对象转换为字节序列的过程
